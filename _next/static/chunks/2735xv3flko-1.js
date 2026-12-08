@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,47626,i=>{"use strict";var r=i.i(43476),t=i.i(89481);i.s(["FlareWord",0,function({variant:i="auto"}){return(0,r.jsx)("div",{"aria-hidden":"true",children:(0,r.jsx)(t.V,{variant:i})})}])}]);

@@ -1,8 +1,8 @@
-:HL["/Shuroqq/_next/static/chunks/0eqaq6txndc4x.css","style"]
+:HL["/Shuroqq/_next/static/chunks/21s8xpz0xyu4p.css","style"]
 :HC["/",""]
 :HL["/Shuroqq/_next/static/chunks/0vislvkjz1955.css","style"]
 :HL["/Shuroqq/_next/static/chunks/3orr6sf0y8wxe.css","style"]
 :HL["https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"about","h":96,"c":"$Q2"}]]
-0:{"b":"FMEC8u3NjIULaOIE3pqwE","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"cCLipckaPayC9ftw1bupe","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
