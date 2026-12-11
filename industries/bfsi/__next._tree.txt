@@ -1,10 +1,10 @@
 :HL["/Shuroqq/_next/static/chunks/21s8xpz0xyu4p.css","style"]
 :HC["/",""]
-:HL["/Shuroqq/_next/static/chunks/0vislvkjz1955.css","style"]
-:HL["/Shuroqq/_next/static/chunks/3orr6sf0y8wxe.css","style"]
+:HL["/Shuroqq/_next/static/chunks/1ni_ihxxsx6f3.css","style"]
+:HL["/Shuroqq/_next/static/chunks/1458ofpn4qc9g.css","style"]
 :HL["/Shuroqq/_next/static/chunks/3u0obc6uetmu3.css","style"]
 :HL["https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"bfsi","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"industries","h":96,"c":"$Q2"}]]
-0:{"b":"cCLipckaPayC9ftw1bupe","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"0aqnrfkJg4j4z7rKn3Co8","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
